@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import { env } from './config'
 // import { env } from './config'
 
 
@@ -22,6 +23,7 @@ function App() {
     //   }
     // }
     // start()
+    console.log("env",env);
   }, [])
 
   return (
