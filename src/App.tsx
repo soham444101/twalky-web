@@ -5,24 +5,24 @@ import { env } from './config'
 
 function App() {
   useEffect(() => {
-    // async function start() {
-    //   try {
-    //     console.log("backendUrl", env.backendUrl);
-    //     if (typeof (env.backendUrl) == "string") {
+    async function start() {
+      try {
+        console.log("backendUrl", env.backendUrl);
+        if (typeof (env.backendUrl) == "string") {
 
-    //       const res = await fetch(env.backendUrl)
-    //       if (res) {
+          const res = await fetch(env.backendUrl)
+          if (res) {
 
-    //         console.log("res", res)
-    //       } else {
-    //         console.log("res empty");
-    //       }
-    //     }
-    //   } catch (error) {
-    //     console.error("Error fetch backend url ", error);
-    //   }
-    // }
-    // start()
+            console.log("res", res)
+          } else {
+            console.log("res empty");
+          }
+        }
+      } catch (error) {
+        console.error("Error fetch ", error);
+      }
+    }
+    start()
     console.log("env",env);
   }, [])
 
