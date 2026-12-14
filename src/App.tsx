@@ -6,7 +6,7 @@ import { env } from './config'
 function App() {
   useEffect(() => {
     async function start() {
-      try {
+      try { 
         console.log("backendUrl", env.backendUrl);
         if (typeof (env.backendUrl) == "string") {
 
